@@ -1,0 +1,12 @@
+pandas~=2.3.3
+beautifulsoup4~=4.14.3
+langchain-core~=1.2.1
+numpy~=2.3.5
+requests~=2.32.5
+langchain-community~=0.4.1
+langchain-openai~=1.1.3
+pydantic~=2.12.5
+matplotlib~=3.10.8
+streamlit~=1.52.2
+uuid~=1.30
+chromadb~=1.3.5
